@@ -92,6 +92,7 @@ Perhaps use 'Mod.foo' (imported from Mod).
 1/3: Building FieldA (FieldA.idr)
 2/3: Building FieldB (FieldB.idr)
 3/3: Building QualField (QualField.idr)
+2/2: Building QualCase (QualCase.idr)
 2/2: Building BadFieldPrefix (BadFieldPrefix.idr)
 Error: While processing right hand side of bad. Name value is not in scope: import was qualified.
 
